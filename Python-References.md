@@ -9,6 +9,7 @@ When following tutorials, it is therefore advisable to bear in mind that we may 
 
 ## Tutorials
 * [A Byte of Python](https://python.swaroopch.com/) - A very good series of introductory tutorials for python 3 (with comments for adapting syntax to python 2).
+* [Code Academy](https://www.codecademy.com/learn/python)
 
 ## Software
 * [PyCharm](https://www.jetbrains.com/pycharm/) - Jack's favourite python IDE.

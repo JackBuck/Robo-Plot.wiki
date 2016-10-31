@@ -19,8 +19,13 @@ Create four functions
 1. StartLargeMotor1(bool, double)    
 2. StopLargeMotor1()    
 3. StartLargeMotor2(bool, double)   
-4. StopLargeMotor2() 
- 
+4. StopLargeMotor2()
+These should be able to reuse code, bool inputs indicate direction and double the speed of the motors.
+
+
+Issue - Research image processing on the pi camera. 
+Any useful information should be collated on a wiki page, further milestones/issues should be raised based on the knowledge gained.
+
 ---
 
 These functions should be able to reuse code, the bool should indicate the direction of the motor, and the double the speed of the motor.

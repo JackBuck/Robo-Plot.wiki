@@ -55,6 +55,9 @@ When you think that you have completed the work needed for an issue
 7. Close the issue.
 8. Celebrate :satisfied:
 
+> **TODO: This process needs tweaking so that**
+> - **The pull request gets closed**
+> - **The changes required to satisfy the tests after merging are done BEFORE the merge is committed**
   
 ---
 

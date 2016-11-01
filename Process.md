@@ -50,7 +50,7 @@ When you think that you have completed the work needed for an issue
 2. Then create a pull request which invites other people to review your work.
 3. Make any changes until you and the reviewer are happy.
 4. Rerun tests.
-5. Merge the change back up to the feature branch.
+5. Merge the change back up to the feature (milestone) branch.
 6. Run tests on feature branch to check the merge didn’t break anything.
 7. Close the issue.
 8. Celebrate :satisfied:

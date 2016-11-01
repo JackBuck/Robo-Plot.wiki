@@ -18,3 +18,8 @@ recommend to the rest of us.
 
 ## Advanced
 - [pro-git: Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain)
+
+## Front Ends for Git
+- https://git-scm.com/download/gui/linux contains a reasonable list of possible gui clients, along with information on whether they are free and which platforms are supported.
+- Hannah uses [TortoiseGit](https://tortoisegit.org/) and demonstrated it at the meeting.
+- Jack is using [SmartGit](http://www.syntevo.com/smartgit/) which does the basics and appears to have good integration with GitHub (including integration with pull requests and comments on commits, though not issues). Importantly for him, SmartGit works on linux whereas TortoiseGit does not!

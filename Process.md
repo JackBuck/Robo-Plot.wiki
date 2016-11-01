@@ -47,7 +47,7 @@ See https://code.tutsplus.com/tutorials/beginning-test-driven-development-in-pyt
 When you think that you have completed the work needed for an issue
 
 1. Check all the tests pass.
-2. Then create a pull request which invites other people to review your work.
+2. Then [create a pull request](https://help.github.com/articles/creating-a-pull-request/) which invites other people to review your work.
 3. Make any changes until you and the reviewer are happy.
 4. Rerun tests.
 5. Merge the change back up to the feature (milestone) branch.

@@ -62,4 +62,4 @@ If we find a bug in the existing master branch we can raise a BUG issue and bran
 
 ---
 
-Merges – merges should NEVER be done as a Fast Forward or Squash or Rebase but always as a threeway merge. This means that we can always see the Master -> Feature -> Issue hierarchy in the git history and it makes it easier to find the point where an error was introduced.
+**Merges** – merges between local branches should NEVER be done as a Fast Forward or Squash or Rebase but always as a three-way merge. This means that we can always see the Master -> Feature -> Issue hierarchy in the git history and it makes it easier to find the point where an error was introduced.

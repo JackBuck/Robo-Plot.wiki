@@ -117,11 +117,11 @@ New files created within the repository directory are not automatically tracked 
 
 ---
 ####Merge branches:  
-Merging branches is done when a milestone or issue is completed in order to move these changes to the parent branch.   
-1. Make sure all change on the child branch have been pushed to GitHub
-1. Go to top level of the repository you are working in.
-1. Perform a fetch to ensure synced with GitHub
-1. Switch to parent branch
+Merging branches is done when a milestone or issue is completed in order to move these changes to the parent branch.  
+1. Make sure all change on the child branch have been pushed to GitHub  
+1. Go to top level of the repository you are working in.  
+1. Perform a fetch to ensure synced with GitHub  
+1. Switch to parent branch  
   1. If you already have that branch in your local repo (without origin prefix)    
     1. Choose to ‘switch’ to this  
     1. Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).  

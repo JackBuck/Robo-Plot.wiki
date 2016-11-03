@@ -128,12 +128,12 @@ Merging branches is done when a milestone or issue is completed in order to move
   1. Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
 1. Select ‘Merge’ in the Tortoise Menu  
 1. Select the branch you wish to merge to the parent branch. Always choose the with origin prefix.   
-1. Check the box No Fast Forward   
-1. Check the box No Commit
-1. Click OK. You will now have pending changes on the parent branch you may also have conflicts.
-1. If you have conflicts, choose ‘Resolve’ from the Tortoise Menu. This opens up a list of the files containing conflicts which you need to go through manually and resolve.  
-11. Once there are no more conflicts run the tests.  
-12. If tests pass commit changes to the parent branch. Note that an automatic message has been put in the commit box. You need to add the #issue number to this possibly using the closes keyword if you want the issue closed.   
+1. Check the box No Fast Forward     
+1. Check the box No Commit  
+1. Click OK. You will now have pending changes on the parent branch you may also have conflicts.  
+1. If you have conflicts, choose ‘Resolve’ from the Tortoise Menu. This opens up a list of the files containing conflicts which you need to go through manually and resolve.    
+1. Once there are no more conflicts run the tests.    
+1. If tests pass commit changes to the parent branch. Note that an automatic message has been put in the commit box. You need to add the #issue number to this possibly using the closes keyword if you want the issue closed.     
 
 ---
 Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.  

@@ -105,8 +105,7 @@ Note there are multiple ways to do each of these things but these are the simple
 
 ---
 ####Add a file to be tracked:  
-New files created within the repository directory are not automatically tracked any changes to these will not be committed unless the file is first added.  
-Right click on the file you wish to add and click add in the Tortoise Menu.   
+New files created within the repository directory are not automatically tracked any changes to these will not be committed unless the file is first added. Right click on the file you wish to add and click add in the Tortoise Menu.   
 
 ---
 ####Commit Pending Changes:  

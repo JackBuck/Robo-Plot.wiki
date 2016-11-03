@@ -61,6 +61,7 @@ Note there are multiple ways to do each of these things but these are the simple
 3. Paste the link from GitHub into the URL box.  
 4. Click OK.  
 
+---
 ####Switch to a branch:  
 1.	Make sure you have no pending changes and all work has been committed  
 1.	Go to top level of the repository you are working in.  
@@ -72,8 +73,7 @@ Note there are multiple ways to do each of these things but these are the simple
     1. Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).   
   1. Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
 
-
-
+---
 ####Create a branch:
 1. Make sure you have no pending changes and all work has been committed  
 1. Go to top level of the repository you are working in.  
@@ -87,10 +87,12 @@ Note there are multiple ways to do each of these things but these are the simple
   1. Fill in the branch name with the issue number and short description of work to be done on the branch.  
   1. Check the “Switch to new branch” box if you want to immediately start work on this branch.  
 
+---
 ####Add a file to be tracked:  
 New files created within the repository directory are not automatically tracked any changes to these will not be committed unless the file is first added.  
 Right click on the file you wish to add and click add in the Tortoise Menu.   
 
+---
 ####Commit Pending Changes:  
 1. Go to top level of the repository you are working in.  
 1. Right click and click ‘Git Commit -> …’ checking that the branch listed there is the one you want to make the changes to.  
@@ -98,6 +100,7 @@ Right click on the file you wish to add and click add in the Tortoise Menu.
 1. Write a commit message that explains the changes you have made and includes #issue number.  
 1. Click Commit to confirm commit.  
 
+---
 ####Merge branches:  
 Merging branches is done when a milestone or issue is completed in order to move these changes to the parent branch.  
 1. Make sure all change on the child branch have been pushed to GitHub  
@@ -117,6 +120,7 @@ Merging branches is done when a milestone or issue is completed in order to move
 11. Once there are no more conflicts run the tests.  
 12. If tests pass commit changes to the parent branch. Note that an automatic message has been put in the commit box. You need to add the #issue number to this possibly using the closes keyword if you want the issue closed.   
 
+---
 Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.  
 
 

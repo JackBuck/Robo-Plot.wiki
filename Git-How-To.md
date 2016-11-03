@@ -24,16 +24,18 @@ Note there are multiple ways to do each of these things but these are the simple
 3. Paste the link from GitHub into the URL box.  
 4. Click OK.  
 
-Switch to a branch:
+####Switch to a branch:  
 1.	Make sure you have no pending changes and all work has been committed  
 2.	Go to top level of the repository you are working in.  
 3.	Perform a fetch to ensure synced with GitHub  
 4.	Select ‘switch/checkout’ in the Tortoise Menu  
 5.	Search for the branch you want to switch to in the top box.  
-      a.	If you already have that branch in your local repo ( branch name showing without origin prefix)  
-              i.	Choose to ‘switch’ to this  
-             ii.	Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).  
-      b.	Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
+  1.    If you already have that branch in your local repo ( branch name showing without origin prefix)  
+  1.  1.  Choose to ‘switch’ to this  
+  1.  1.  Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).  
+.. *     b.	Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
+
+
 
 ####Create a branch:
 1.	Make sure you have no pending changes and all work has been committed  

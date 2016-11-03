@@ -24,16 +24,16 @@ version last committed to the local repo. These are called ‘Pending Changes’
 **Commit Hash:** Unique ID number of the commit.  
 
 ---
-**Diff:**A comparison between two commits – how the files are different between the two. Recommend getting a better diff tool than the inbuilt one BeyondCompare is the one I use.   
+**Diff:** A comparison between two commits – how the files are different between the two. Recommend getting a better diff tool than the inbuilt one BeyondCompare is the one I use.   
 
 ---
 **Branch:** A pointer to a commit. Although often a number of commits will be referred to as a 'branch' Git stores branches as a pointer to a commit. When you make a commit on a branch the pointer is update to reference that commit.
 
 ---
-*Orphaned Commit:** If a branch is deleted without being first merged to another, any commits will become 'orphaned' This may be done deliberately if this work is no longer needed but if done accidentally work can be lost. Git automatically deletes these commits periodically!
+**Orphaned Commit:** If a branch is deleted without being first merged to another, any commits will become 'orphaned' This may be done deliberately if this work is no longer needed but if done accidentally work can be lost. Git automatically deletes these commits periodically!
 
 ---
-*Tag:** A label on a commit. This does not move when more commits are added and protects a commit and its history from being orphaned.
+**Tag:** A label on a commit. This does not move when more commits are added and protects a commit and its history from being orphaned.
 
 ---
 **Fetch:** Update your remote tracking branches to match the origin.  

@@ -1,0 +1,83 @@
+## Definitions#
+**Origin:** Repository held on GitHub.  
+**Remote Tracking Branches:** The ‘copy’ of the origin on your own computer, you are responsible for keeping this up to date.  
+**Local Repository:** Repository you have on your computer. This is where you commit your changes to.  
+**Working Directory:** This is the version of the directory on your computer some of the files may be different to the version last committed to the local repo. These are called ‘Pending Changes’ because the expectation is that these will be committed when ready.   
+**Pending Changes:** The changes in your working directory that have not been committed yet. These can be seen by clicking ‘Diff’ in the Tortoise Menu.  
+**Commit (noun):**A snapshot of the state of the files at a particular moment in time.  
+**Commit(verb):** To create a snapshot of the files in their current state that will be saved in history forever. (This is cheap and does not take up much memory you should do this frequently )   
+**Diff:**A comparison between two commits – how the files are different between the two. Recommend getting a better diff tool than the inbuilt one BeyondCompare is the one I use.   
+**Fetch:** Update your remote tracking branches to match the origin.  
+**Pull:** A fetch AND these changes are merged to the current branch you are on in your local repository. This can result in conflicts that need to be resolved.  
+**Push:** Pushes any commits on your current branch in the local repo up to the origin. If your branch doesn’t yet exist on the remote it is created. Note that if you are out of date with the origin you may get an error. In this case you need to PULL (and resolve any conflicts) and then try again. Any commits you make are local to you until they are pushed – recommend pushing after every commit.  
+**Rebase:**DO NOT TOUCH (unless you are working on a local branch and know what you are doing)   
+**Squash:**DO NOT TOUCH (unless you are working on a local branch and know what you are doing)   
+**Fast forward merge:** DO NOT USE a type of merge that moves the commits to the end of the branch being merged to instead of creating a merge commit.     
+**Three-way merge:**The type of merge we want to do. Two branches merging to become one, this preserves branching history.      
+**Cloning:** Creating remote tracking branches and local repository on your computer based off a remote origin (GitHub for us)     
+
+# How to:
+Note there are multiple ways to do each of these things but these are the simplest way to do them using Tortoise Git.
+####Clone a Repo:  
+1. Got to the folder you want to clone the repo to.  
+2. Right click and click Git Clone.  
+3. Paste the link from GitHub into the URL box.  
+4. Click OK.  
+
+Switch to a branch:
+1.	Make sure you have no pending changes and all work has been committed  
+2.	Go to top level of the repository you are working in.  
+3.	Perform a fetch to ensure synced with GitHub  
+4.	Select ‘switch/checkout’ in the Tortoise Menu  
+5.	Search for the branch you want to switch to in the top box.  
+      a.	If you already have that branch in your local repo ( branch name showing without origin prefix)  
+              i.	Choose to ‘switch’ to this  
+             ii.	Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).  
+      b.	Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
+
+####Create a branch:
+1.	Make sure you have no pending changes and all work has been committed  
+2.	Go to top level of the repository you are working in.  
+3.	Perform a fetch to ensure synced with GitHub  
+4.	Switch to the branch you want to branch from, this will usually be a feature.  
+       a.	If you already have that branch in your local repo (without origin prefix)  
+              i.	Choose to ‘switch’ to this  
+             ii.	Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (Github).  
+       b.	Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
+5.	Choose create branch.  
+       a.	Fill in the branch name with the issue number and short description of work to be done on the branch.  
+       b.	Check the “Switch to new branch” box if you want to immediately start work on this branch.  
+
+####Add a file to be tracked:  
+New files created within the repository directory are not automatically tracked any changes to these will not be committed unless the file is first added.  
+Right click on the file you wish to add and click add in the Tortoise Menu.   
+
+####Commit Pending Changes:  
+1.	Go to top level of the repository you are working in.  
+2.	Right click and click ‘Git Commit -> …’ checking that the branch listed there is the one you want to make the changes to.  
+3.	Check that the files listed are the ones you expected to change. You can also check that the files have been changed in the way you expect by double clicking on them to view the differences or ‘diff’  
+4.	Write a commit message that explains the changes you have made and includes #issue number.  
+5.	Click Commit to confirm commit.  
+
+####Merge branches:  
+Merging branches is done when a milestone or issue is completed in order to move these changes to the parent branch.  
+1.	Make sure all change on the child branch have been pushed to GitHub  
+2.	Go to top level of the repository you are working in.  
+3.	Perform a fetch to ensure synced with GitHub  
+4.	Switch to parent branch  
+      a.	If you already have that branch in your local repo (without origin prefix)    
+              i.	Choose to ‘switch’ to this  
+             ii.	Immediately perform a ‘Pull’ to make sure this branch is up to date with the origin (GitHub).  
+      b.	Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
+5.	Select ‘Merge’ in the Tortoise Menu  
+6.	Select the branch you wish to merge to the parent branch. Always choose the with origin prefix.   
+7.	Check the box No Fast Forward   
+8.	Check the box No Commit
+9.	Click OK. You will now have pending changes on the parent branch you may also have conflicts.
+10.	If you have conflicts, choose ‘Resolve’ from the Tortoise Menu. This opens up a list of the files containing conflicts which you need to go through manually and resolve.  
+11.	Once there are no more conflicts run the tests.  
+12.	If tests pass commit changes to the parent branch. Note that an automatic message has been put in the commit box. You need to add the #issue number to this possibly using the closes keyword if you want the issue closed.   
+
+Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.  
+
+

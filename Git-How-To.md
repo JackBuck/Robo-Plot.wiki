@@ -27,6 +27,15 @@ version last committed to the local repo. These are called ‘Pending Changes’
 **Diff:**A comparison between two commits – how the files are different between the two. Recommend getting a better diff tool than the inbuilt one BeyondCompare is the one I use.   
 
 ---
+**Branch:** A pointer to a commit. Although often a number of commits will be referred to as a 'branch' Git stores branches as a pointer to a commit. When you make a commit on a branch the pointer is update to reference that commit.
+
+---
+*Orphaned Commit:** If a branch is deleted without being first merged to another, any commits will become 'orphaned' This may be done deliberately if this work is no longer needed but if done accidentally work can be lost. Git automatically deletes these commits periodically!
+
+---
+*Tag:** A label on a commit. This does not move when more commits are added and protects a commit and its history from being orphaned.
+
+---
 **Fetch:** Update your remote tracking branches to match the origin.  
 
 ---
@@ -60,6 +69,13 @@ Note there are multiple ways to do each of these things but these are the simple
 2. Right click and click Git Clone.  
 3. Paste the link from GitHub into the URL box.  
 4. Click OK.  
+
+---
+####Fetch:  
+1. Go to top level of the repository you are working in.    
+2. Choose 'Fetch' from the Tortoise Menu 
+3. Check 'Tags' this means any tags people create will appear on your remote tracking branch.  
+4. Check 'Prune' this means that any branches deleted on the GitHub have their respective remote tracking branches deleted. This stops you having redundant remote tracking branches which can get confused (speaking from experience).
 
 ---
 ####Switch to a branch:  

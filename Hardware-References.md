@@ -11,3 +11,4 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Intructables:** [XY-Plotter-Using a belt driven mechanism](https://www.instructables.com/id/X-Y-Plotter/)
 
 ## Possible Parts (for estimate cost idea)
+* **Amazon:** [Couplings](https://www.amazon.co.uk/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Flexible+Shaft+Coupling)

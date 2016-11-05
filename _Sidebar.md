@@ -2,7 +2,8 @@
 - [Development Process](https://github.com/JackBuck/Robo-Plot/wiki/Development-Process)
 - [Image Processing](https://github.com/JackBuck/Robo-Plot/wiki/Image-Processing)
 
-### General References
+### General
+- [Git How To](https://github.com/JackBuck/Robo-Plot/wiki/Git-How-To)
 - [Git References](https://github.com/JackBuck/Robo-Plot/wiki/Git-References)
 - [Python References](https://github.com/JackBuck/Robo-Plot/wiki/Python-References)
 - [Hardware References](https://github.com/JackBuck/Robo-Plot/wiki/Hardware-References)

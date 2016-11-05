@@ -12,3 +12,4 @@ Some tutorials and other useful learning/reference material for controlling the 
 
 ## Possible Parts (for estimate cost idea)
 * **Amazon:** [Couplings](https://www.amazon.co.uk/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Flexible+Shaft+Coupling)
+* **Amazon:** [Lead Screws + Kits](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=lead+screw&rh=i%3Aaps%2Ck%3Alead+screw)

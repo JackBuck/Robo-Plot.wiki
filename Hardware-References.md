@@ -9,3 +9,5 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Youtube:** [XY-Plotter-Using a lead screw design 1:00, showing coupling](https://www.youtube.com/watch?v=04Syb738gKk) 
 * **Youtube:** [XY-Plotter-Using belt/bearings/aluminium profile/coupling and Rack and Pinion for pen 1:00](https://www.youtube.com/watch?v=rCUZT1Rrmek)
 * **Intructables:** [XY-Plotter-Using a belt driven mechanism](https://www.instructables.com/id/X-Y-Plotter/)
+
+## Possible Parts (for estimate cost idea)

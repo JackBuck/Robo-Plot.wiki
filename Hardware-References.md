@@ -5,5 +5,5 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Youtube:** [Stepper Motor Control with the Raspberry Pi](https://www.youtube.com/watch?v=Dc16mKFA7Fo)
 * **Youtube:** [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc)
 * **Youtube:** [XY-Plotter-Using a lead screw design 1:00, showing coupling](https://www.youtube.com/watch?v=04Syb738gKk) 
-* **Youtube:** [XY-Plotter-Using a lead screw/bearings/aluminium profile/coupling and Rack and Pinion for pen 1:00](https://www.youtube.com/watch?v=rCUZT1Rrmek)
+* **Youtube:** [XY-Plotter-Using belt/bearings/aluminium profile/coupling and Rack and Pinion for pen 1:00](https://www.youtube.com/watch?v=rCUZT1Rrmek)
 * **Intructables:** [XY-Plotter-Using a belt driven mechanism](https://www.instructables.com/id/X-Y-Plotter/)

@@ -14,3 +14,7 @@ When following tutorials, it is therefore advisable to bear in mind that we may 
 ## Software
 * [PyCharm](https://www.jetbrains.com/pycharm/) - Jack's favourite python IDE.
 * [IPython](https://ipython.org/) - A better (more powerful) interactive python shell than whatever the default is.
+
+
+## Pi Emulator
+* [Pi Emulator](https://roderickvella.wordpress.com/2016/06/28/raspberry-pi-gpio-emulator/) - Emulator we are using to test are code.

@@ -14,3 +14,5 @@ http://raspberrypi.stackexchange.com/questions/22040/take-images-in-a-short-time
 http://raspberrypi.stackexchange.com/questions/24232/picamera-taking-pictures-fast-and-processing-them  
 https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=50075  
 **http://www.pyimagesearch.com/2015/12/28/increasing-raspberry-pi-fps-with-python-and-opencv/**  
+
+http://www.roborealm.com/tutorial/line_following/slide010.php

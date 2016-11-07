@@ -10,3 +10,4 @@ https://github.com/OpenLabTools/OpenLabTools/wiki/Using-the-Raspberry-Pi-camera-
 http://stackoverflow.com/questions/4837124/stroke-width-transform-swt-implementation-java-c
 http://nzee-wifi.blogspot.co.uk/2013/01/line-following-robot-using-camera-basic.html
 http://www.seattlerobotics.org/encoder/200011/LineDetect2.htm
+http://raspberrypi.stackexchange.com/questions/22040/take-images-in-a-short-time-using-the-raspberry-pi-camera-module

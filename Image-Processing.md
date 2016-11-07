@@ -4,3 +4,7 @@ https://www.raspberrypi.org/blog/an-image-processing-robot-for-robocup-junior/
 
 #### Tutorials #
 https://github.com/OpenLabTools/OpenLabTools/wiki/Using-the-Raspberry-Pi-camera-module-with-SimpleCV
+
+
+#### Links which look interesting but not fully read yet.
+http://stackoverflow.com/questions/4837124/stroke-width-transform-swt-implementation-java-c

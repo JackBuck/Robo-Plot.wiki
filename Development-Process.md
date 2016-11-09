@@ -150,6 +150,19 @@ The naming convention for a merge commit is:
 
 The `#<issue-number>` tags will convert on GitHub to links to the corresponding issue. This will also cause the commit to appear on the issue page.
 
+> **Note:** The default comment character in a commit message is #.
+> This will clearly mess up the commit message naming convention.
+> We can't change GitHub, but we can change the comment character.
+
+> For example, to change the comment character to '%':
+> * Open GitBashHere somewhere inside the Robo-Plot repository
+> * Enter `git config --local core.commentchar %`
+
+> This will automatically change the instructions you see in the editor.
+
+> However, if you are using a fancy GUI front end then it is likely it will ask you for the commit message up front, and then commit via `git commit -m "Whatever-your-message-was"`.
+> If this is the case then there are no comment characters and you will not notice a problem!
+
 The merge commit naming convention is designed to fit in with the automatic title given to merge commits created on GitHub via pull requests. Therefore, when merging a pull request [via the web interface](https://help.github.com/articles/merging-a-pull-request/#merging-a-pull-request-using-the-github-web-interface) you need only put in the description part:
 
     Closes issue #<issue-number>.

@@ -10,7 +10,7 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Youtube:** [XY-Plotter-Using belt/bearings/aluminium profile/coupling and Rack and Pinion for pen 1:00](https://www.youtube.com/watch?v=rCUZT1Rrmek)
 * **Instructables:** [XY-Plotter-Using a belt driven mechanism](https://www.instructables.com/id/X-Y-Plotter/)
 
-## Possible Parts (for estimate cost idea)
+## Possible Parts (for estimate cost)
 * **Amazon:** [Couplings](https://www.amazon.co.uk/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Flexible+Shaft+Coupling)
 * **Amazon:** [Lead Screws + Kits](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=lead+screw&rh=i%3Aaps%2Ck%3Alead+screw)
 * **Amazon:** [Bearings](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=bearings&rh=i%3Aaps%2Ck%3Abearings)

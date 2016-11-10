@@ -2,6 +2,9 @@
 #### General Image Processing #
 https://www.raspberrypi.org/blog/an-image-processing-robot-for-robocup-junior/
 
+## Focussing the camera close up #  
+http://raspi.tv/2013/adapt-your-raspberry-pi-camera-for-close-up-use
+
 #### Tutorials #
 https://github.com/OpenLabTools/OpenLabTools/wiki/Using-the-Raspberry-Pi-camera-module-with-SimpleCV
 

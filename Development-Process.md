@@ -141,6 +141,8 @@ The naming convention for a commit on an issue branch is:
     
     If desired, a longer description goes here (after the blank line).
 
+Note the spaces around the colons are *very* important!!
+
 The naming convention for a merge commit is:
 
     Merge pull request #<pull-request-number> from JackBuck/<branch-name>

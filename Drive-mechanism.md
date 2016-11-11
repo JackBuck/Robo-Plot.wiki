@@ -2,6 +2,7 @@
 
 ## Problems
 - There is a hysteresis 'yaw' in the system.
+- If the acrylic is too thin then it will crack when screwing in the dowel. On our first attempt we used 10mm and it was too thin.
 
 ## Ideas
 - Glue several cutouts of the sliding bit together to get a better width of the sheath around the guide rods. There is nasty plastic glue in rapid somewhere!

@@ -1,3 +1,6 @@
+### Camera photos  
+[Photos of test path using pi camera](https://drive.google.com/drive/folders/0B1bLptTMLGBZNEF2aGpPUWNZQzg?usp=sharing)
+
 ### Useful Links #
 #### General Image Processing #
 https://www.raspberrypi.org/blog/an-image-processing-robot-for-robocup-junior/

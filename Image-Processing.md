@@ -22,3 +22,7 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=50075
 **http://www.pyimagesearch.com/2015/12/28/increasing-raspberry-pi-fps-with-python-and-opencv/**  
 
 http://www.roborealm.com/tutorial/line_following/slide010.php
+
+
+Useful links for HH
+http://stackoverflow.com/questions/20130227/matplotlib-connect-scatterplot-points-with-line-python

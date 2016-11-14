@@ -24,5 +24,6 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=50075
 http://www.roborealm.com/tutorial/line_following/slide010.php
 
 
-Useful links for HH
+Useful links for HH  
 http://stackoverflow.com/questions/20130227/matplotlib-connect-scatterplot-points-with-line-python
+http://stackoverflow.com/questions/19766757/replacing-numpy-elements-if-condition-is-met

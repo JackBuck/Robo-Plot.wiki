@@ -22,3 +22,4 @@ When following tutorials, it is therefore advisable to bear in mind that we may 
 
 ## Improving speed in Python
 * [Iterating over arrays](http://stackoverflow.com/questions/34161588/speed-up-the-iteration-over-2d-numpy-array) - Faster way to iterate over arrays.
+* [Different methods to improve python speed](http://technicaldiscovery.blogspot.co.uk/2011/06/speeding-up-python-numpy-cython-and.html)

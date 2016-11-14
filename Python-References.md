@@ -18,3 +18,7 @@ When following tutorials, it is therefore advisable to bear in mind that we may 
 
 ## Pi Emulator
 * [Pi Emulator](https://roderickvella.wordpress.com/2016/06/28/raspberry-pi-gpio-emulator/) - Emulator we are using to test our code.
+
+
+## Improving speed in Python
+* [Iterating over arrays](http://stackoverflow.com/questions/34161588/speed-up-the-iteration-over-2d-numpy-array) - Faster way to iterate over arrays.

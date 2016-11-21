@@ -2,7 +2,7 @@
 Some tutorials and other useful learning/reference material for controlling the hardware connected to the pi.
 
 ##Lead Screw
-* **Pololu:** [8mmD 4 start 2mm pitch lead screw with motor spec](https://www.amazon.co.uk/Lead-Start-Screw-Printer-L300mm/dp/B01M0X5VMB/ref=sr_1_9?ie=UTF8&qid=1479295502&sr=8-9&keywords=4+start+lead+screws)
+* **Pololu:** [8mmD 4 start 2mm pitch lead screw with motor spec](https://www.pololu.com/product/2268)
 
 ## Motors
 * **Youtube:** [Stepper Motor Control with the Raspberry Pi](https://www.youtube.com/watch?v=Dc16mKFA7Fo)

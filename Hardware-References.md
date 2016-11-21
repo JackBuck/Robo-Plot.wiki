@@ -18,7 +18,7 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Amazon:** [Couplings](https://www.amazon.co.uk/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Flexible+Shaft+Coupling)
 * **Amazon:** [Lead Screws + Kits](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=lead+screw&rh=i%3Aaps%2Ck%3Alead+screw)
 * **Amazon:** [8mm Lead Screw 4mm Pitch] (https://www.amazon.co.uk/CNBTR-300mm-Stainless-Steel-Printer/dp/B01EV3IV7K/ref=sr_1_5?ie=UTF8&qid=1479293558&sr=8-5&keywords=4mm+lead+screw)
-* **Amazon:** [8Dmm Lead Screw 2mm Pitch, 4 start] (https://www.amazon.co.uk/Lead-Start-Screw-Printer-L300mm/dp/B01M0X5VMB/ref=sr_1_9?ie=UTF8&qid=1479295502&sr=8-9&keywords=4+start+lead+screws)
+* **Amazon:** [8Dmm Lead Screw 2mm Pitch, 4 start] (https://www.amazon.co.uk/Anycubic-L400mm-Start-Screw-Printer/dp/B01KL84GW8/ref=sr_1_1?ie=UTF8&qid=1479725426&sr=8-1&keywords=T8%2B8mm%2BLead%2B4%2BStart%2BLead%2BScrew&th=1)
 * **Amazon:** [Bearings](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=bearings&rh=i%3Aaps%2Ck%3Abearings)
 * **Amazon:** [Belts and Pulleys](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=belt+pulleys&rh=i%3Aaps%2Ck%3Abelt+pulleys)
 * **Amazon:** [Rods](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=metal+rod&rh=i%3Aaps%2Ck%3Ametal+rod)

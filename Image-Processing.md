@@ -28,3 +28,4 @@ Useful links for HH
 http://stackoverflow.com/questions/20130227/matplotlib-connect-scatterplot-points-with-line-python
 http://stackoverflow.com/questions/19766757/replacing-numpy-elements-if-condition-is-met
 https://www.researchgate.net/publication/263985989_APPROXIMATION_OF_POLYGONAL_CURVES_WITH_MINIMUM_NUMBER_OF_LINE_SEGMENTS_OR_MINIMUM_ERROR  
+[Drawing Lines Python](http://stackoverflow.com/questions/13053443/drawing-a-line-on-an-image-with-pil)

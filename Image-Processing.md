@@ -30,6 +30,7 @@ http://stackoverflow.com/questions/19766757/replacing-numpy-elements-if-conditio
 https://www.researchgate.net/publication/263985989_APPROXIMATION_OF_POLYGONAL_CURVES_WITH_MINIMUM_NUMBER_OF_LINE_SEGMENTS_OR_MINIMUM_ERROR  
 [Drawing Lines Python](http://stackoverflow.com/questions/13053443/drawing-a-line-on-an-image-with-pil)   
 [Select part of image](http://stackoverflow.com/questions/6496394/how-can-i-select-a-part-of-a-image-using-python)  
-[Draw rectangle around area of interest](http://www.nafisahmad.com/2014/10/how-to-draw-rectangle-with-more-then.html)  
+[Draw rectangle around area of interest](http://www.nafisahmad.com/2014/10/how-to-draw-rectangle-with-more-then.html)
+[Draw Rectangle 2](http://stackoverflow.com/questions/37435369/matplotlib-how-to-draw-a-rectangle-on-image)  
 [Draw a circle on an image](http://stackoverflow.com/questions/2980366/python-draw-a-circle-with-pil)  
 [Combine images into 1 file](http://stackoverflow.com/questions/30227466/combine-several-images-horizontally-with-python)  

@@ -22,3 +22,4 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Amazon:** [Bearings](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=bearings&rh=i%3Aaps%2Ck%3Abearings)
 * **Amazon:** [Belts and Pulleys](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=belt+pulleys&rh=i%3Aaps%2Ck%3Abelt+pulleys)
 * **Amazon:** [Rods](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=metal+rod&rh=i%3Aaps%2Ck%3Ametal+rod)
+* **Amazon:** [Bushings](https://www.amazon.co.uk/BQLZR-10x12x10mm-Lubricating-Oilless-Bearing/dp/B00S5NEIQQ/ref=sr_1_9?ie=UTF8&qid=1480417043&sr=8-9&keywords=self+lubricating+bushings)

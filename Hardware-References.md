@@ -23,4 +23,4 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Amazon:** [Belts and Pulleys](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=belt+pulleys&rh=i%3Aaps%2Ck%3Abelt+pulleys)
 * **Amazon:** [Rods](https://www.amazon.co.uk/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=metal+rod&rh=i%3Aaps%2Ck%3Ametal+rod)
 * **Amazon:** [Bushings](https://www.amazon.co.uk/BQLZR-10x12x10mm-Lubricating-Oilless-Bearing/dp/B00S5NEIQQ/ref=sr_1_9?ie=UTF8&qid=1480417043&sr=8-9&keywords=self+lubricating+bushings)
-* **Amazon:** [Rigid Coupler](https://www.amazon.co.uk/BQLZR-Coupling-Aluminum-Transmission-Connector/dp/B016U6J8XM/ref=sr_1_18?ie=UTF8&qid=1480495109&sr=8-18-spons&keywords=5mm+to+6mm+coupler&psc=1)
+* **Amazon:** [Rigid Coupler](https://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480495288&sr=8-1&keywords=8mm+to+6mm+couplerhttps://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480495288&sr=8-1&keywords=8mm+to+6mm+coupler)

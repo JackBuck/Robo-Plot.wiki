@@ -15,6 +15,7 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Instructables:** [XY-Plotter-Using a belt driven mechanism](https://www.instructables.com/id/X-Y-Plotter/)
 
 ## Possible Parts (for estimate cost)
+* **Amazon:** [Coupling 5mm-8mm](https://www.amazon.co.uk/Motor-Coupler-Flexible-Coupling-5mmx8mm/dp/B00DGYHVFO/ref=sr_1_1?s=diy&ie=UTF8&qid=1480675266&sr=1-1&keywords=5mm+to+8mm+coupler)
 * **Amazon:** [Coupling 6mm-8mm](https://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480675072&sr=8-1&keywords=6mm+to+8mm+Coupling)
 * **Amazon:** [8Dmm Lead Screw 2mm Pitch, 4 start] (https://www.amazon.co.uk/Anycubic-L400mm-Start-Screw-Printer/dp/B01KL84GW8/ref=sr_1_1?ie=UTF8&qid=1479725426&sr=8-1&keywords=T8%2B8mm%2BLead%2B4%2BStart%2BLead%2BScrew&th=1)
 * **Amazon:** [Bearings](https://www.amazon.co.uk/Vktech-Skateboard-Scooter-Roller-Bearings/dp/B00D04YF9U/ref=sr_1_4?ie=UTF8&qid=1480674837&sr=8-4&keywords=bearings)

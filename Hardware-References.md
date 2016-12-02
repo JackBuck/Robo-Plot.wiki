@@ -21,6 +21,5 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Amazon:** [Bearings](https://www.amazon.co.uk/Vktech-Skateboard-Scooter-Roller-Bearings/dp/B00D04YF9U/ref=sr_1_4?ie=UTF8&qid=1480674837&sr=8-4&keywords=bearings)
 * **Amazon:** [Mild Steel Bar](https://www.amazon.co.uk/Mild-Steel-Round-10mm-Diameter/dp/B00E7PA6CG?th=1)
 * **Amazon:** [Bushings](https://www.amazon.co.uk/BQLZR-10x12x10mm-Lubricating-Oilless-Bearing/dp/B00S5NEIQQ/ref=sr_1_9?ie=UTF8&qid=1480417043&sr=8-9&keywords=self+lubricating+bushings)
-* **Amazon:** [Rigid Coupler](https://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480495288&sr=8-1&keywords=8mm+to+6mm+couplerhttps://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480495288&sr=8-1&keywords=8mm+to+6mm+coupler)
 * **RS-Components:** [Encoder](http://uk.rs-online.com/web/p/mechanical-rotary-encoders/6234215/)
 * **Bang Good:** [Pi camera cable](http://www.banggood.com/15Pin-FFC-FPC-Flexible-Ribbon-Flat-Cable-Wire-For-Raspberry-Pi-Camera-Module-p-1003383.html)

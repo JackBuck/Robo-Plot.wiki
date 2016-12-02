@@ -16,7 +16,6 @@ Some tutorials and other useful learning/reference material for controlling the 
 
 ## Possible Parts (for estimate cost)
 * **Amazon:** [Coupling 6mm-8mm](https://www.amazon.co.uk/Motor-Wheel-Coupling-Stainless-Coupler/dp/B01GKWCDZ6/ref=sr_1_1?ie=UTF8&qid=1480675072&sr=8-1&keywords=6mm+to+8mm+Coupling)
-* **Amazon:** [Lead Screws + Kits](https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=lead+screw&rh=i%3Aaps%2Ck%3Alead+screw)
 * **Amazon:** [8Dmm Lead Screw 2mm Pitch, 4 start] (https://www.amazon.co.uk/Anycubic-L400mm-Start-Screw-Printer/dp/B01KL84GW8/ref=sr_1_1?ie=UTF8&qid=1479725426&sr=8-1&keywords=T8%2B8mm%2BLead%2B4%2BStart%2BLead%2BScrew&th=1)
 * **Amazon:** [Bearings](https://www.amazon.co.uk/Vktech-Skateboard-Scooter-Roller-Bearings/dp/B00D04YF9U/ref=sr_1_4?ie=UTF8&qid=1480674837&sr=8-4&keywords=bearings)
 * **Amazon:** [Mild Steel Bar](https://www.amazon.co.uk/Mild-Steel-Round-10mm-Diameter/dp/B00E7PA6CG?th=1)

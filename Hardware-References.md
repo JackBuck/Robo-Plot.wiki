@@ -23,3 +23,4 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **Amazon:** [Bushings](https://www.amazon.co.uk/BQLZR-10x12x10mm-Lubricating-Oilless-Bearing/dp/B00S5NEIQQ/ref=sr_1_9?ie=UTF8&qid=1480417043&sr=8-9&keywords=self+lubricating+bushings)
 * **RS-Components:** [Encoder](http://uk.rs-online.com/web/p/mechanical-rotary-encoders/6234215/)
 * **Bang Good:** [Pi camera cable](http://www.banggood.com/15Pin-FFC-FPC-Flexible-Ribbon-Flat-Cable-Wire-For-Raspberry-Pi-Camera-Module-p-1003383.html)
+* **Ebay:** [Roller limit microswitch](http://www.ebay.co.uk/itm/10Pcs-Micro-Roller-Lever-Arm-Open-Close-Limit-Switch-KW12-3-PCB-Microswitch-SWUK/112122426009?_trksid=p2045573.c100505.m3226&_trkparms=aid%3D555014%26algo%3DPL.DEFAULT%26ao%3D1%26asc%3D38661%26meid%3D3f1e9f7ef7c34952b9ec26d5fbd72132%26pid%3D100505%26rk%3D1%26rkt%3D1%26)

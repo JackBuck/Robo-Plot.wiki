@@ -1,15 +1,17 @@
 ## Definitions#
-**Origin:** Repository held on GitHub. 
+**Local Repository:** Repository you have on your computer. This is where you commit your changes to.  
+
+---
+**Remote Repository:** A git repository on another computer.
+
+---
+**Origin:** The default remote repository (by default, this is the repository you cloned from). This should be the repository on GitHub.
 
 ---
 **Remote Tracking Branches:** The ‘copy’ of the origin on your own computer, you are responsible for keeping this up to date. 
- 
----
-**Local Repository:** Repository you have on your computer. This is where you commit your changes to.  
 
 --- 
-**Working Directory:** This is the version of the directory on your computer some of the files may be different to the
-version last committed to the local repo. These are called ‘Pending Changes’ because the expectation is that these will be committed when ready.
+**Working Directory:** This is the version of the directory on your computer some of the files may be different to the version last committed to the local repo. These are called ‘Pending Changes’ because the expectation is that these will be committed when ready.
   
 ---
 **Pending Changes:** The changes in your working directory that have not been committed yet. These can be seen by clicking ‘Diff’ in the Tortoise Menu. 
@@ -136,7 +138,18 @@ Merging branches is done when a milestone or issue is completed in order to move
 1. Once there are no more conflicts run the tests.    
 1. If tests pass commit changes to the parent branch. Note that an automatic message has been put in the commit box. You need to add the #issue number to this possibly using the closes keyword if you want the issue closed.     
 
+*Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.*
+
 ---
-Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.  
+####Add Another Remote
+For example, adding the pi as a remote in order to be able to deploy code at the lab sessions.
 
+1. Open a bash terminal and change directory to be inside the repository.
+   On windows in the file explorer, right click -> '*Git-Bash Here*' while in the repository folder.
+2. `git remote add robo-plot ssh://pi@robo-plot/~/SoftwareDevelopment/Robo-Plot`
+3. To view remotes
+   `git remote -vv`
 
+Provided the name `robo-plot` resolves to the pi's ip address, you will now be able to push to the pi:  
+`git push robo-plot <branch-name>`  
+You will be asked for the login details of the pi each time.

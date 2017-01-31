@@ -24,3 +24,5 @@ Some tutorials and other useful learning/reference material for controlling the 
 * **RS-Components:** [Encoder](http://uk.rs-online.com/web/p/mechanical-rotary-encoders/6234215/)
 * **Bang Good:** [Pi camera cable](http://www.banggood.com/15Pin-FFC-FPC-Flexible-Ribbon-Flat-Cable-Wire-For-Raspberry-Pi-Camera-Module-p-1003383.html)
 * **Ebay:** [Roller limit microswitch](http://www.ebay.co.uk/itm/10Pcs-Micro-Roller-Lever-Arm-Open-Close-Limit-Switch-KW12-3-PCB-Microswitch-SWUK/112122426009?_trksid=p2045573.c100505.m3226&_trkparms=aid%3D555014%26algo%3DPL.DEFAULT%26ao%3D1%26asc%3D38661%26meid%3D3f1e9f7ef7c34952b9ec26d5fbd72132%26pid%3D100505%26rk%3D1%26rkt%3D1%26)
+* **Banggood:** [Cheaper 300mm lead screw] (http://www.banggood.com/3D-Printer-T8-12481214mm-300mm-Lead-Screw-8mm-Thread-With-Copper-Nut-For-Stepper-Motor-p-1112698.html?rmmds=search)
+* **Banggood:** [Cheaper 4mm lead screw] (http://www.banggood.com/400mm-T8-Lead-Screw-8mm-Thread-2mm-Pitch-Lead-Screw-with-Copper-Nut-3D-Printer-Z-Axis-p-979643.html?rmmds=search)

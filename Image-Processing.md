@@ -61,11 +61,11 @@ Move around these points taking photos.
 * Check whether the artifacts lie entirely within the photo (i.e. the bounding box does not touch the edges of the photo.    
 
 
- * If inside
-   * Take the image within the bounding box and apply a white border.  
-   * [Give this image to the the OCR.](http://www.manejandodatos.es/2014/11/ocr-python-easy/)  
-   * Store resulting number and centre position in a sortable container  
-   * Add bounding box to mask  
+ * If inside 
+    * Take the image within the bounding box and apply a white border. 
+    * [Give this image to the the OCR.](http://www.manejandodatos.es/2014/11/ocr-python-easy/) 
+    * Store resulting number and centre position in a sortable container 
+    * Add bounding box to mask 
 
  * If outside it is an 'overlapping' artifact - store artifact centre.  
 

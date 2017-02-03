@@ -64,8 +64,7 @@ Move around these points taking photos.
  * If inside 
     * Take the image within the bounding box and apply a white border. 
     * [Give this image to the the OCR.](http://www.manejandodatos.es/2014/11/ocr-python-easy/) [using a number only feature](http://softwarerecs.stackexchange.com/questions/27834/accurate-open-source-ocr-for-handwritten-numbers)   
--_** Max a function to do this would be useful! Try it for just numbers first then see it will recognise a full stop for the point!! **_ 
-Some mock images to try - I will get camera images asap.  
+_**Max a function to do this would be useful! Try it for just numbers first then see it will recognise a full stop for a point! Below are some mock images to try - I will get camera images asap.**_  
 [NumberRecognition1](https://drive.google.com/open?id=0B1bLptTMLGBZWTFaLVV0cXZ1MVU)  
 [NumberRecognition1DOT](https://drive.google.com/open?id=0B1bLptTMLGBZbC1lUnVCV0JWd1k)  
 [NumberRecognition34](https://drive.google.com/open?id=0B1bLptTMLGBZVVhuYU15WVM0bzA)  

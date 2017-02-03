@@ -38,5 +38,5 @@ https://www.researchgate.net/publication/263985989_APPROXIMATION_OF_POLYGONAL_CU
 
 
 
-Number recognition links
+Number recognition links  
 http://hanzratech.in/2015/02/24/handwritten-digit-recognition-using-opencv-sklearn-and-python.html

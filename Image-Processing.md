@@ -34,3 +34,9 @@ https://www.researchgate.net/publication/263985989_APPROXIMATION_OF_POLYGONAL_CU
 [Draw Rectangle 2](http://stackoverflow.com/questions/37435369/matplotlib-how-to-draw-a-rectangle-on-image)  
 [Draw a circle on an image](http://stackoverflow.com/questions/2980366/python-draw-a-circle-with-pil)  
 [Combine images into 1 file](http://stackoverflow.com/questions/30227466/combine-several-images-horizontally-with-python)  
+
+
+
+
+Number recognition links
+http://hanzratech.in/2015/02/24/handwritten-digit-recognition-using-opencv-sklearn-and-python.html

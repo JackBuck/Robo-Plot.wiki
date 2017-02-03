@@ -39,4 +39,49 @@ https://www.researchgate.net/publication/263985989_APPROXIMATION_OF_POLYGONAL_CU
 
 
 Number recognition links  
-http://hanzratech.in/2015/02/24/handwritten-digit-recognition-using-opencv-sklearn-and-python.html
+http://hanzratech.in/2015/02/24/handwritten-digit-recognition-using-opencv-sklearn-and-python.html   
+https://saxenarajat99.wordpress.com/2014/10/04/optical-character-recognition-in-python/  
+https://github.com/haywood/Handwriting-Recognition-System  
+http://softwarerecs.stackexchange.com/questions/27834/accurate-open-source-ocr-for-handwritten-numbers  
+https://www.learnopencv.com/blob-detection-using-opencv-python-c/
+
+
+IDEA:
+1.
+Create a path whereby if a photo is taken at each point the entire a4 sheet is covered.  
+Create a blank mask over the a4 sheet. This is so we can blank out numbers already found.  
+Move around these points taking photos.  
+
+* [First apply the mask to the photo](http://stackoverflow.com/questions/10469235/apply-mask-to-color-image) to cover any artifacts already analysed.
+* [Detect Artifacts](http://docs.opencv.org/3.2.0/d4/d73/tutorial_py_contours_begin.html)  
+(also see colour detection code)
+* [Use bounding boxes](http://docs.opencv.org/3.1.0/da/d0c/tutorial_bounding_rects_circles.html)
+* [Group artifacts that are sufficiently close (assume they are part of the same number)](http://answers.opencv.org/question/27897/creating-regions-of-interest-roi-by-clustering-fragmented-contours/)  
+* Combine bounding boxes of grouped artifacts.
+* Check whether the artifacts lie entirely within the photo (i.e. the bounding box does not touch the edges of the photo.    
+
+
+ * If inside
+   * Take the image within the bounding box and apply a white border.  
+   * [Give this image to the the OCR.](http://www.manejandodatos.es/2014/11/ocr-python-easy/)  
+   * Store resulting number and centre position in a sortable container  
+   * Add bounding box to mask  
+
+ * If outside it is an 'overlapping' artifact - store artifact centre.  
+
+* Once all the artifacts have been examined for each 'overlapping' artifact:
+ * Move to the centre of the artifact
+ * Take photo and apply mask
+ * Examine photo for central artifact(s) - Process artifact as above (group, combine bounding boxes, analyse, add to container)
+
+* Move to the next position in original list.
+
+
+* Sort list of positions based on the number identified. (Do we want to check for gaps or just accept it may not be perfect?)
+* Offset positions for pen.
+* Create curve from points.
+* Follow curve.
+
+
+
+

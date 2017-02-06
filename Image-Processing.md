@@ -45,7 +45,7 @@ https://github.com/haywood/Handwriting-Recognition-System
 http://softwarerecs.stackexchange.com/questions/27834/accurate-open-source-ocr-for-handwritten-numbers  
 https://www.learnopencv.com/blob-detection-using-opencv-python-c/
 
-
+### Number recognition ###
 IDEA:
 1.
 Create a path whereby if a photo is taken at each point the entire a4 sheet is covered.  

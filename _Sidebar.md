@@ -1,9 +1,11 @@
 ### Project Specific Pages
 - [Development Process](https://github.com/JackBuck/Robo-Plot/wiki/Development-Process)
+- [File Structure](https://github.com/JackBuck/Robo-Plot/wiki/File-Structure)
 - [Testing](https://github.com/JackBuck/Robo-Plot/wiki/Testing)
 - [Overall Software Plan](https://github.com/JackBuck/Robo-Plot/wiki/Overall-Software-Plan)
 - [Image Processing](https://github.com/JackBuck/Robo-Plot/wiki/Image-Processing)
 - [Drive Mechanism](https://github.com/JackBuck/Robo-Plot/wiki/Drive-mechanism)
+- [SVG to Polyline](https://github.com/JackBuck/Robo-Plot/wiki/SVG-to-polyline-References)
 
 ### General
 - [Git How To](https://github.com/JackBuck/Robo-Plot/wiki/Git-How-To)

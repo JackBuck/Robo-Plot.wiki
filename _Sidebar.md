@@ -6,6 +6,7 @@
 - [Image Processing](https://github.com/JackBuck/Robo-Plot/wiki/Image-Processing)
 - [Drive Mechanism](https://github.com/JackBuck/Robo-Plot/wiki/Drive-mechanism)
 - [SVG to Polyline](https://github.com/JackBuck/Robo-Plot/wiki/SVG-to-polyline-References)
+- [Challenge 2](https://github.com/JackBuck/Robo-Plot/wiki/Challenge-2)
 
 ### General
 - [Git How To](https://github.com/JackBuck/Robo-Plot/wiki/Git-How-To)

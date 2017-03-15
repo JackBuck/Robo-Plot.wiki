@@ -3,7 +3,7 @@
 What is left on challenge two:
 
 * Get the various functions to play nicely with each other. (MUST)
-* Write functionality to recognise when the camera is not centred over the correct place and pad the limit accordingly.
+* Write functionality to recognise when the camera is not centred over the correct place and pad the limit accordingly. (MUST)
 * Add in test cases for average rows to have paths the minimum distance from the current path. (MUST)
 * Adapt the function to dynamically change the search area based on the white found (MUST/SHOULD) (I think we may be able to find a value that at least means we don’t fail)
     * Currently we have a fixed search width but do not think there is a value that can deal with both nearby paths (and acute angles) and long corners.

@@ -1,4 +1,4 @@
-## Definitions#
+## Definitions
 **Local Repository:** Repository you have on your computer. This is where you commit your changes to.  
 
 ---
@@ -66,21 +66,21 @@
 
 # How to:
 Note there are multiple ways to do each of these things but these are the simplest way to do them using Tortoise Git.
-####Clone a Repo:  
+#### Clone a Repo:  
 1. Got to the folder you want to clone the repo to.  
 2. Right click and click Git Clone.  
 3. Paste the link from GitHub into the URL box.  
 4. Click OK.  
 
 ---
-####Fetch:  
+#### Fetch:  
 1. Go to top level of the repository you are working in.    
 2. Choose 'Fetch' from the Tortoise Menu 
 3. Check 'Tags' this means any tags people create will appear on your remote tracking branch.  
 4. Check 'Prune' this means that any branches deleted on the GitHub have their respective remote tracking branches deleted. This stops you having redundant remote tracking branches which can get confused (speaking from experience).
 
 ---
-####Switch to a branch:  
+#### Switch to a branch:  
 1.	Make sure you have no pending changes and all work has been committed  
 1.	Go to top level of the repository you are working in.  
 1.	Perform a fetch to ensure synced with GitHub  
@@ -92,7 +92,7 @@ Note there are multiple ways to do each of these things but these are the simple
   1. Otherwise choose the branch with origin prefix and ‘checkout’ this branch.  
 
 ---
-####Create a branch:
+#### Create a branch:
 1. Make sure you have no pending changes and all work has been committed  
 1. Go to top level of the repository you are working in.  
 1. Perform a fetch to ensure synced with GitHub  
@@ -106,11 +106,11 @@ Note there are multiple ways to do each of these things but these are the simple
   1. Check the “Switch to new branch” box if you want to immediately start work on this branch.  
 
 ---
-####Add a file to be tracked:  
+#### Add a file to be tracked:  
 New files created within the repository directory are not automatically tracked any changes to these will not be committed unless the file is first added. Right click on the file you wish to add and click add in the Tortoise Menu.   
 
 ---
-####Commit Pending Changes:  
+#### Commit Pending Changes:  
 1. Go to top level of the repository you are working in.  
 1. Right click and click ‘Git Commit -> …’ checking that the branch listed there is the one you want to make the changes to.  
 1. Check that the files listed are the ones you expected to change. You can also check that the files have been changed in the way you expect by double clicking on them to view the differences or ‘diff’  
@@ -118,7 +118,7 @@ New files created within the repository directory are not automatically tracked 
 1. Click Commit to confirm commit.  
 
 ---
-####Merge branches:  
+#### Merge branches:  
 Merging branches is done when a milestone or issue is completed in order to move these changes to the parent branch.
   
 1. Make sure all change on the child branch have been pushed to GitHub  
@@ -141,7 +141,7 @@ Merging branches is done when a milestone or issue is completed in order to move
 *Note that if we do not ensure that all our functions are tested, we cannot easily know if we have merged things correctly and things could become messy.*
 
 ---
-####Add Another Remote
+#### Add Another Remote
 For example, adding the pi as a remote in order to be able to deploy code at the lab sessions.
 
 1. Open a bash terminal and change directory to be inside the repository.
